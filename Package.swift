@@ -12,8 +12,8 @@ let package = Package(
     targets: [
         .binaryTarget(
             name: "Playgap",
-            url: "https://github.com/playgap/ios-sdk/releases/download/6.3.1/Playgap.xcframework.zip",
-            checksum: "e940caa3f4112955d56da256825b9b1cc7875f8a13826d32316cd678ae3c55a8"
+            url: "https://github.com/playgap/ios-sdk/releases/download/6.3.2/Playgap.xcframework.zip",
+            checksum: "69ebc735b2d014482fd6e75e5110b801fe49e85fa12c9380e332bf9f0864def5"
         )
     ]
 )
